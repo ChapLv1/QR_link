@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Chuyển hướng Facebook Video</title>
+  <script>
+    // Mở deeplink app Facebook
+    window.location = "fb://video/172ZdqdpB1";
+
+    // Nếu không mở được trong 2 giây, chuyển sang web
+    setTimeout(function() {
+      window.location.href = "https://www.facebook.com/share/v/172ZdqdpB1/?mibextid=wwXIfr";
+    }, 2000);
+  </script>
+</head>
+<body>
+  <p>Nếu không được chuyển hướng, <a href="https://www.facebook.com/share/v/172ZdqdpB1/?mibextid=wwXIfr">bấm vào đây để xem video</a>.</p>
+</body>
+</html>
